@@ -1,0 +1,41 @@
+## Build artifacts
+bin/
+obj/
+out/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider
+.idea/
+
+## Rider, VSCode
+.vscode/
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+## DotCover, ReSharper
+*.dotCover
+_ReSharper*/
+*.DotSettings.user
+
+## Publish output
+publish/
+
+## Logs
+*.log
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Secret settings
+appsettings.Development.json

@@ -1,0 +1,6 @@
+@SsrApi_HostAddress = http://localhost:5106
+
+GET {{SsrApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
